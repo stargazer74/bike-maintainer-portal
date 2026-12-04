@@ -30,7 +30,7 @@
 		<div class="wp-block-group">
 			<!-- wp:navigation {"overlayMenu":"mobile","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"right"},"ariaLabel":"<?php echo esc_html__( 'Main navigation', 'bike-maintainer' ); ?>"} -->
 				<!-- wp:navigation-link {"label":"<?php echo esc_html__( 'Features', 'bike-maintainer' ); ?>","url":"<?php echo esc_url( bike_maintainer_features_url() ); ?>","kind":"custom"} /-->
-				<!-- wp:navigation-link {"label":"<?php echo esc_html__( 'App', 'bike-maintainer' ); ?>","url":"<?php echo esc_url( bike_maintainer_home_url( 'app' ) ); ?>","kind":"custom"} /-->
+				<!-- wp:navigation-link {"label":"<?php echo esc_html__( 'Android app', 'bike-maintainer' ); ?>","url":"<?php echo esc_url( bike_maintainer_home_url( 'app' ) ); ?>","kind":"custom"} /-->
 				<!-- wp:navigation-link {"label":"<?php echo esc_html__( 'Self-hosting', 'bike-maintainer' ); ?>","url":"<?php echo esc_url( bike_maintainer_home_url( 'betrieb' ) ); ?>","kind":"custom"} /-->
 				<!-- wp:navigation-link {"label":"<?php echo esc_html__( 'FAQ', 'bike-maintainer' ); ?>","url":"<?php echo esc_url( bike_maintainer_home_url( 'faq' ) ); ?>","kind":"custom"} /-->
 				<!-- wp:navigation-link {"label":"<?php echo esc_html__( 'Forum', 'bike-maintainer' ); ?>","url":"<?php echo esc_url( bike_maintainer_forum_url() ); ?>","kind":"custom"} /-->
@@ -43,7 +43,7 @@
 			<!-- wp:buttons {"className":"bm-header-app"} -->
 			<div class="wp-block-buttons bm-header-app">
 				<!-- wp:button {"style":{"spacing":{"padding":{"top":"0.55rem","bottom":"0.55rem","left":"1.1rem","right":"1.1rem"}},"typography":{"fontSize":"0.9rem"}}} -->
-				<div class="wp-block-button"><a class="wp-block-button__link has-custom-font-size wp-element-button" href="#bm-app" style="padding-top:0.55rem;padding-right:1.1rem;padding-bottom:0.55rem;padding-left:1.1rem;font-size:0.9rem"><?php esc_html_e( 'Open the app', 'bike-maintainer' ); ?></a></div>
+				<div class="wp-block-button"><a class="wp-block-button__link has-custom-font-size wp-element-button" href="#bm-app" style="padding-top:0.55rem;padding-right:1.1rem;padding-bottom:0.55rem;padding-left:1.1rem;font-size:0.9rem"><?php esc_html_e( 'Open the web app', 'bike-maintainer' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->

@@ -448,7 +448,7 @@ add_shortcode(
 	static function () {
 		$app = bike_maintainer_app_url();
 		if ( ! bike_maintainer_subscription_offered() ) {
-			return bike_maintainer_buttons( array( array( $app, __( 'Open the app', 'bike-maintainer' ) ) ) );
+			return bike_maintainer_buttons( array( array( $app, __( 'Open the web app', 'bike-maintainer' ) ) ) );
 		}
 		$seller = sprintf(
 			/* translators: 1: link to the terms, 2: link to the withdrawal information, 3: link to the refund policy */

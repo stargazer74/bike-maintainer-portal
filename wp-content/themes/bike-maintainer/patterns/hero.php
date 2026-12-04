@@ -44,7 +44,7 @@ $bm_heading = wp_kses(
 			<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"2rem"},"blockGap":"1rem"}}} -->
 			<div class="wp-block-buttons" style="margin-top:2rem">
 				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#bm-app"><?php esc_html_e( 'Open the app', 'bike-maintainer' ); ?></a></div>
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#bm-app"><?php esc_html_e( 'Open the web app', 'bike-maintainer' ); ?></a></div>
 				<!-- /wp:button -->
 
 				<!-- wp:button {"className":"is-style-secondary"} -->
