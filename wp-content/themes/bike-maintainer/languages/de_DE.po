@@ -195,13 +195,6 @@ msgstr "Selbst betreiben"
 msgid "FAQ"
 msgstr "FAQ"
 
-#: functions.php:451
-#: patterns/feature-tour.php:164
-#: patterns/header.php:46
-#: patterns/hero.php:47
-msgid "Open the app"
-msgstr "Zur App"
-
 #: patterns/hero.php
 msgctxt "Pattern title"
 msgid "Hero with app preview"
@@ -551,6 +544,7 @@ msgid "The Android app: what it does as a card, how to get it as a second card w
 msgstr "Die Android-App: was sie kann als Karte, wie man sie bekommt als zweite Karte mit Link zu den Releases."
 
 #: patterns/app.php:17
+#: patterns/header.php:33
 msgid "Android app"
 msgstr "Android-App"
 
@@ -665,10 +659,6 @@ msgstr "Für jedes Fahrzeug"
 #: patterns/features.php:147
 msgid "Motorcycles, cars, bicycles, e-bikes, quads and scooters side by side, each with its own maintenance plan and history."
 msgstr "Motorräder, Autos, Fahrräder, E-Bikes, Quads und Roller nebeneinander, jedes mit eigenem Wartungsplan und eigener Historie."
-
-#: patterns/header.php:33
-msgid "App"
-msgstr "App"
 
 #: patterns/hero.php:33
 msgid "Open source · in the portal, on your own hardware and as an Android app"
@@ -1143,3 +1133,10 @@ msgstr "Die App erkennt Arbeitsblätter und Tacho auf deinem Handy. Das Foto wir
 #: patterns/feature-tour.php:73
 msgid "Reminders of due maintenance as notifications, recording maintenance right at the vehicle, setting up vehicles and maintenance plans and photographing worksheets. Take the mileage from a photo of the odometer: your phone reads it, the photo is not stored. Without a connection, the app shows the last data and sends your entries later. Without Google services, for the portal and for your own server."
 msgstr "Erinnerungen an fällige Wartungen als Benachrichtigung, Wartung direkt am Fahrzeug eintragen, Fahrzeuge und Wartungspläne anlegen und Arbeitsblätter fotografieren. Den Kilometerstand nimmst du per Foto vom Tacho: Dein Handy liest ihn, das Foto wird nicht gespeichert. Ohne Netz zeigt die App den letzten Stand und sendet deine Einträge später. Ohne Google-Dienste, für das Portal und für deinen eigenen Server."
+
+#: functions.php:451
+#: patterns/feature-tour.php:164
+#: patterns/header.php:46
+#: patterns/hero.php:47
+msgid "Open the web app"
+msgstr "Zur Web-App"
